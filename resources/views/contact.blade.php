@@ -27,39 +27,39 @@
         <div class="row g-4 justify-content-center">
 
             {{-- Alamat --}}
-            <div class="col-md-6 col-lg-3">
+            <div class="col-md-6 col-lg-6">
                 <div class="card shadow contact-card">
                     <i class="bi bi-geo-alt-fill contact-icon"></i>
                     <h5 class="fw-bold">Alamat</h5>
-                    <p class="mb-0"> Jl. Kartini No.1, RT.01/RW.02, Kota Bogor</p>
+                    <p class="mb-0">Jl. Budi Utomo No. 7 RT.004 RW.008, Kel. Pasar Baru Kec. Sawah Besar Jakarta Pusat Provinsi Daerah Khusus Ibukota Jakarta 10710</p>
                 </div>
             </div>
 
             {{-- Telepon --}}
-            <div class="col-md-6 col-lg-3">
+            <div class="col-md-6 col-lg-6">
                 <div class="card shadow contact-card">
                     <i class="bi bi-telephone-fill contact-icon"></i>
-                    <h5 class="fw-bold">Telepon</h5>
-                    <p class="mb-0">(0251) 8324361</p>
+                    <h5 class="fw-bold">Telepon / Fax</h5>
+                    <p class="mb-0">021-3813630 / (021) 350 4091</p>
                 </div>
             </div>
 
             {{-- Email --}}
-            <div class="col-md-6 col-lg-3">
+            <div class="col-md-6 col-lg-6">
                 <div class="card shadow contact-card">
                     <i class="bi bi-envelope-fill contact-icon"></i>
                     <h5 class="fw-bold">Email</h5>
-                    <p class="mb-0">sman9bogor@ymail.com</p>
+                    <p class="mb-0">smkn1jakarta@gmail.com</p>
                 </div>
             </div>
 
             {{-- Website --}}
-            <div class="col-md-6 col-lg-3">
+            <div class="col-md-6 col-lg-6">
                 <div class="card shadow contact-card">
                     <i class="bi bi-globe2 contact-icon"></i>
                     <h5 class="fw-bold">Website</h5>
-                    <a href="https://smanegeri9kotabogor.sch.id/" target="_blank">
-                        smanegeri9kotabogor.sch.id
+                    <a href="https:https://smkn1jakarta.sch.id/" target="_blank">
+                        https://smkn1jakarta.sch.id/
                     </a>
                 </div>
             </div>
@@ -78,7 +78,7 @@
                         allowfullscreen
                         loading="lazy"
                         referrerpolicy="no-referrer-when-downgrade"
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31878.24539252193!2d106.7604786!3d-6.5532527!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69c7cb00f7ea81%3A0x55a0d3f83a1d32dc!2sSMAN%209%20Bogor!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid">
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126.999999999!2d106.832!3d-6.169!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6a1f3b7b6c1bfb%3A0x123456789abcdef!2sSMKN%201%20Jakarta!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid">
                     </iframe>
                 </div>
             </div>

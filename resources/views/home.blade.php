@@ -8,14 +8,14 @@
     </div> -->
 
     <div class="container my-5">
-        <h2 class="text-center mb-4 text-white">Informasi Sekolah</h2>
+        <h2 class="text-center mb-4 text-white">The First To The Best</h2>
 
         <div class="row text-center">
             <div class="col-md-4 mb-3">
                 <div class="card shadow">
                     <div class="card-body">
-                        <h3>Biodata</h3>
-                        <p>Informasi lengkap mengenai profil sekolah.</p>
+                        <h3>Profil</h3>
+                        <p>Identitas Sekolah</p>
                         <a href="/biodata" class="btn btn-primary">Buka</a>
                     </div>
                 </div>
@@ -25,7 +25,7 @@
                 <div class="card shadow">
                     <div class="card-body">
                         <h3>Sejarah</h3>
-                        <p>Sejarah berdirinya sekolah dari awal hingga kini.</p>
+                        <p>Sejarah SMKN 1 Jakarta</p>
                         <a href="/sejarah" class="btn btn-primary">Buka</a>
                     </div>
                 </div>
@@ -35,7 +35,7 @@
                 <div class="card shadow">
                     <div class="card-body">
                         <h3>Kontak</h3>
-                        <p>Alamat & nomor telepon sekolah.</p>
+                        <p>Kontak Sekolah</p>
                         <a href="/contact" class="btn btn-primary">Buka</a>
                     </div>
                 </div>
